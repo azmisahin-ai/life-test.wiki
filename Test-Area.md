@@ -32,12 +32,6 @@ Ping atacak ana programa, kendi kodlarını gönderecek,
 bu kodlar teste girecek. Bu kodlarda işlevsiz komut toksa daha fazla time alacak
 Notlar:
 
-------------------------------------------------------
-Buradan çıkartılan notlar:
-
-bir programın nasıl geliştirilebileceğiyle ilgili bir fikir alışverişi.
-programın nasıl test edileceği ve optimize edileceği hakkında bilgiler .
-
 
 
 =========================================================================
@@ -73,7 +67,33 @@ eşlenme sırasında fazladan harcayacak
 Test = TE Programcik kodlarını gönderdiğinde ana program tarafından teste girecek, eğer testten iyi not alırsa daha fazla yime gönderecek.
 
 ---------------------------------------------
+
+
+
+new idea 3
+
+Programcığı yazmaya çalışacağım.
+
+- Ben bir programcığım, assembler kullanırım
+- Ana programa ping atarım
+ping olarak attığım bilgiler şunlar
+* kendi kodlarım
+* kaç kez eşlenme yaptığım
+* elimde kalan time miktarım
+- kendimi kopyalarım. kopyalarken gelişigüzel kod eklerim
+- eşlenme sayısı bittiğinde ölürüm, kayıttan silinirim
+- eşlenme öncesi ve sonrasında birer ping atarım
+- ping at öncesi.. EŞ onrası
+- eşlenme yap
+
+EŞ + EA + T -> Eşleme yap 
+
+==================================================================
 Buradan çıkartılan notlar:
+
+bir programın nasıl geliştirilebileceğiyle ilgili bir fikir alışverişi.
+programın nasıl test edileceği ve optimize edileceği hakkında bilgiler .
+
 
 1. Programcığın kodlarını ana programa gönderir.
 
@@ -95,3 +115,4 @@ tüketir.
 
 8. Programcığın kodları durmadan çalışmaya devam
 eder.
+
