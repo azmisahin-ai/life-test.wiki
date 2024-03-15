@@ -38,3 +38,60 @@ Buradan çıkartılan notlar:
 bir programın nasıl geliştirilebileceğiyle ilgili bir fikir alışverişi.
 programın nasıl test edileceği ve optimize edileceği hakkında bilgiler .
 
+
+
+=========================================================================
+
+new ideas 2
+
+Yaşın Süresi Boyunca Eşleme Sayısı: EŞ
+
+e, e2, e3
+
+Bunlar normalde degeri katsayılar.
+
+Bunları anaprogam otomatik olarak yada manuel
+olarade yani benim tarafından değiştirilebilir.
+
+Ölme: Eslarme sayısını tükettiğinde ölmeli
+ve kayıttan silinmeli.
+
+Eşlenme Aralığı: EA
+
+a,a2,a3
+katsayılar
+
+Time (1) Bunuana program gönderecek.
+Programak bun sürekli enerji gibi harçayacak
+
+t,t2,t3 T =
+
+katsayılar
+
+eşlenme sırasında fazladan harcayacak
+
+Test = TE Programcik kodlarını gönderdiğinde ana program tarafından teste girecek, eğer testten iyi not alırsa daha fazla yime gönderecek.
+
+---------------------------------------------
+Buradan çıkartılan notlar:
+
+1. Programcığın kodlarını ana programa gönderir.
+
+2. Ana program kodları test eder.
+
+3. Testten iyi not alırsa programcığın kodları ana
+programa eklenir.
+
+4. Testten kötü not alırsa programcığın kodları silinir.
+
+5. Programcığın kodları ana programa eklendikten sonra
+çoğalmaya başlar.
+
+6. Programcığın kodları çoğalırken yeni fonksiyonlar
+geliştirir.
+
+7. Programcığın kodları enerji gibi kaynakları
+tüketir.
+
+8. Programcığın kodları durmadan çalışmaya devam
+eder.
